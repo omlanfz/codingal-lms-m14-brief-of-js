@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Lessons 79-84: All Activities & ACP</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f4f9; color: #333; padding: 20px; }
+        h1 { text-align: center; color: #2c3e50; }
+        h2 { background-color: #2c3e50; color: white; padding: 10px; border-radius: 5px; margin-top: 40px; }
+        .activity-box { background: white; border: 1px solid #ddd; padding: 15px; margin-bottom: 15px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .activity-title { font-weight: bold; color: #e67e22; margin-bottom: 10px; border-bottom: 2px solid #eee; padding-bottom: 5px; }
+        .acp-box { background: #e8f6f3; border: 1px solid #1abc9c; } /* Highlight for ACP */
+        .acp-title { color: #16a085; }
+        button { background-color: #3498db; color: white; border: none; padding: 8px 15px; cursor: pointer; border-radius: 4px; margin-top: 5px; }
+        button:hover { background-color: #2980b9; }
+        .output { background-color: #222; color: #0f0; padding: 10px; margin-top: 10px; font-family: monospace; border-radius: 4px; min-height: 20px; white-space: pre-wrap; }
+        input { padding: 5px; border: 1px solid #ccc; border-radius: 4px; }
+    </style>
+</head>
+<body>
+
+    <h1>JS Exercise Solutions (Lessons 79-84)</h1>
+
+    <h2>Lesson 79: Brief on JavaScript</h2>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 1: Data Types in Detail</div>
+        <p>Click to see various data types printed to the console/output.</p>
+        <button onclick="l79_act1()">Show Data Types</button>
+        <div id="out_79_1" class="output">Result will appear here...</div>
+    </div>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 2: let and const keywords</div>
+        <p>Demonstrating reassigning variables.</p>
+        <button onclick="l79_act2()">Test Variables</button>
+        <div id="out_79_2" class="output">Result will appear here...</div>
+    </div>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 3: Conditional Statements</div>
+        <input type="number" id="ageInput" placeholder="Enter your age">
+        <button onclick="l79_act3()">Check Eligibility</button>
+        <div id="out_79_3" class="output">Result will appear here...</div>
+    </div>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 4: Generate random numbers (While Loop)</div>
+        <button onclick="l79_act4()">Generate Numbers</button>
+        <div id="out_79_4" class="output">Result will appear here...</div>
+    </div>
+
+    <div class="activity-box acp-box">
+        <div class="activity-title acp-title">ACP: Print Random Numbers</div>
+        <p>Simple random number printer.</p>
+        <button onclick="l79_acp()">Print Random</button>
+        <div id="out_79_acp" class="output">Result will appear here...</div>
+    </div>
+
+    <h2>Lesson 80: Classes in JavaScript</h2>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 1: Purpose of 'this' keyword</div>
+        <button onclick="l80_act1()">Show 'this' context</button>
+        <div id="out_80_1" class="output">Result will appear here...</div>
+    </div>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 2: JS Class</div>
+        <p>Create a Student class and display info.</p>
+        <button onclick="l80_act2()">Create Student</button>
+        <div id="out_80_2" class="output">Result will appear here...</div>
+    </div>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 3: Class Inheritance</div>
+        <p>Car extends Vehicle.</p>
+        <button onclick="l80_act3()">Show Inheritance</button>
+        <div id="out_80_3" class="output">Result will appear here...</div>
+    </div>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 4: Static Methods in Class</div>
+        <button onclick="l80_act4()">Call Static Method</button>
+        <div id="out_80_4" class="output">Result will appear here...</div>
+    </div>
+
+    <div class="activity-box acp-box">
+        <div class="activity-title acp-title">ACP: Class in JS</div>
+        <p>Create a Gadget class.</p>
+        <button onclick="l80_acp()">Run ACP</button>
+        <div id="out_80_acp" class="output">Result will appear here...</div>
+    </div>
+
+    <h2>Lesson 81: Array Sorting and Mapping</h2>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 1: Sort and Reverse Strings</div>
+        <p>Original: ["Banana", "Orange", "Apple", "Mango"]</p>
+        <button onclick="l81_act1()">Sort & Reverse</button>
+        <div id="out_81_1" class="output">Result will appear here...</div>
+    </div>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 2: Sort and Reverse Numbers</div>
+        <p>Original: [40, 100, 1, 5, 25, 10]</p>
+        <button onclick="l81_act2()">Sort Numbers</button>
+        <div id="out_81_2" class="output">Result will appear here...</div>
+    </div>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 3: Map an Array</div>
+        <p>Multiply every number in [4, 9, 16, 25] by 10.</p>
+        <button onclick="l81_act3()">Map Array</button>
+        <div id="out_81_3" class="output">Result will appear here...</div>
+    </div>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 4: Evaluate Variables</div>
+        <p>Evaluating simple expressions.</p>
+        <button onclick="l81_act4()">Evaluate</button>
+        <div id="out_81_4" class="output">Result will appear here...</div>
+    </div>
+
+    <div class="activity-box acp-box">
+        <div class="activity-title acp-title">ACP: Map and Arrange an Array</div>
+        <p>Map (square root) then Sort.</p>
+        <button onclick="l81_acp()">Run ACP</button>
+        <div id="out_81_acp" class="output">Result will appear here...</div>
+    </div>
+
+    <h2>Lesson 82: JavaScript in Detail</h2>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 1: Type Conversion</div>
+        <button onclick="l82_act1()">Convert Types</button>
+        <div id="out_82_1" class="output">Result will appear here...</div>
+    </div>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 2: Search and Replace String</div>
+        <p>Text: "Please visit Microsoft!" (Replace Microsoft with Google)</p>
+        <button onclick="l82_act2()">Search & Replace</button>
+        <div id="out_82_2" class="output">Result will appear here...</div>
+    </div>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 3: Error Handling (Try/Catch)</div>
+        <button onclick="l82_act3()">Trigger Error</button>
+        <div id="out_82_3" class="output">Result will appear here...</div>
+    </div>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 4: Arrow Function</div>
+        <button onclick="l82_act4()">Run Arrow Function</button>
+        <div id="out_82_4" class="output">Result will appear here...</div>
+    </div>
+
+    <div class="activity-box acp-box">
+        <div class="activity-title acp-title">ACP: Handle Errors in JS</div>
+        <p>Input a number between 5 and 10:</p>
+        <input id="errInput" type="text">
+        <button onclick="l82_acp()">Test Input</button>
+        <div id="out_82_acp" class="output">Result will appear here...</div>
+    </div>
+
+    <h2>Lesson 83: JSON and JS Asynchronous</h2>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 1: JSON in JS</div>
+        <button onclick="l83_act1()">Parse & Stringify</button>
+        <div id="out_83_1" class="output">Result will appear here...</div>
+    </div>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 2: Callback Functions</div>
+        <button onclick="l83_act2()">Run Callback</button>
+        <div id="out_83_2" class="output">Result will appear here...</div>
+    </div>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 3: Promises in JS</div>
+        <button onclick="l83_act3()">Execute Promise</button>
+        <div id="out_83_3" class="output">Waiting for click...</div>
+    </div>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 4: Async/Await</div>
+        <button onclick="l83_act4()">Run Async/Await</button>
+        <div id="out_83_4" class="output">Waiting for click...</div>
+    </div>
+
+    <div class="activity-box acp-box">
+        <div class="activity-title acp-title">ACP: Asynchronous Functions</div>
+        <button onclick="l83_acp()">Run Async ACP</button>
+        <div id="out_83_acp" class="output">Waiting...</div>
+    </div>
+
+    <h2>Lesson 84: Validation in JS</h2>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 1: Form Validation</div>
+        <form onsubmit="event.preventDefault(); l84_act1();">
+            Email: <input type="text" id="emailVal"> (Must include @)<br><br>
+            <button type="submit">Validate Form</button>
+        </form>
+        <div id="out_84_1" class="output">Result...</div>
+    </div>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 2: Validation using API</div>
+        <input id="numVal" type="number" min="10" max="100" required>
+        <button onclick="l84_act2()">Check Validity (10-100)</button>
+        <div id="out_84_2" class="output">Result...</div>
+    </div>
+
+    <div class="activity-box">
+        <div class="activity-title">Activity 3: Calculator using JS</div>
+        <input id="calc1" type="number" style="width: 50px">
+        <select id="operator">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">*</option>
+            <option value="/">/</option>
+        </select>
+        <input id="calc2" type="number" style="width: 50px">
+        <button onclick="l84_act3()">Calculate</button>
+        <div id="out_84_3" class="output">Result...</div>
+    </div>
+
+    <div class="activity-box acp-box">
+        <div class="activity-title acp-title">ACP: Validate Inputs</div>
+        <p>Enter a number less than 50:</p>
+        <input id="acp84Input" type="number">
+        <button onclick="l84_acp()">Validate</button>
+        <div id="out_84_acp" class="output">Result...</div>
+    </div>
+
+    <script>
+        // --- Helpers ---
+        function log(id, text) {
+            document.getElementById(id).innerText = text;
+        }
+
+        // ================= LESSON 79 LOGIC =================
+        function l79_act1() {
+            let str = "Hello";
+            let num = 123;
+            let bool = true;
+            let obj = {name: "John"};
+            log("out_79_1", `String: ${typeof str}\nNumber: ${typeof num}\nBoolean: ${typeof bool}\nObject: ${typeof obj}`);
+        }
+
+        function l79_act2() {
+            let x = 10;
+            const y = 20;
+            let msg = `Initial: x=${x}, y=${y}\n`;
+            x = 15; // Allowed
+            // y = 25; // This would cause an error
+            msg += `Changed x to 15. Cannot change const y.`;
+            log("out_79_2", msg);
+        }
+
+        function l79_act3() {
+            let age = document.getElementById("ageInput").value;
+            let result = (age >= 18) ? "You are eligible to vote." : "You are too young to vote.";
+            log("out_79_3", result);
+        }
+
+        function l79_act4() {
+            let i = 0;
+            let text = "";
+            while (i < 5) {
+                text += "Random: " + Math.floor(Math.random() * 100) + "\n";
+                i++;
+            }
+            log("out_79_4", text);
+        }
+
+        function l79_acp() {
+            log("out_79_acp", "Here is a random number: " + Math.random());
+        }
+
+        // ================= LESSON 80 LOGIC =================
+        function l80_act1() {
+            const person = {
+                firstName: "John",
+                lastName: "Doe",
+                fullName: function() {
+                    return this.firstName + " " + this.lastName;
+                }
+            };
+            log("out_80_1", "Output of this.fullName(): " + person.fullName());
+        }
+
+        function l80_act2() {
+            class Student {
+                constructor(name, year) {
+                    this.name = name;
+                    this.year = year;
+                }
+            }
+            let s1 = new Student("Alice", 2023);
+            log("out_80_2", `Class Object created: ${s1.name} enrolled in ${s1.year}`);
+        }
+
+        function l80_act3() {
+            class Vehicle {
+                constructor(brand) { this.brand = brand; }
+                present() { return 'I have a ' + this.brand; }
+            }
+            class Car extends Vehicle {
+                constructor(brand, mod) {
+                    super(brand);
+                    this.model = mod;
+                }
+                show() { return this.present() + ', it is a ' + this.model; }
+            }
+            let myCar = new Car("Ford", "Mustang");
+            log("out_80_3", myCar.show());
+        }
+
+        function l80_act4() {
+            class Helper {
+                static hello() {
+                    return "Hello!! I am a static method.";
+                }
+            }
+            // Cannot call static method on object, only on Class
+            log("out_80_4", Helper.hello());
+        }
+
+        function l80_acp() {
+            class Gadget {
+                constructor(name) { this.name = name; }
+            }
+            let g = new Gadget("Smartphone");
+            log("out_80_acp", "My gadget is: " + g.name);
+        }
+
+        // ================= LESSON 81 LOGIC =================
+        function l81_act1() {
+            let fruits = ["Banana", "Orange", "Apple", "Mango"];
+            let sorted = [...fruits].sort();
+            let reversed = [...fruits].sort().reverse();
+            log("out_81_1", `Sorted: ${sorted.join(", ")}\nReversed: ${reversed.join(", ")}`);
+        }
+
+        function l81_act2() {
+            let points = [40, 100, 1, 5, 25, 10];
+            // Numeric sort requires a compare function
+            points.sort(function(a, b){return a - b});
+            log("out_81_2", "Numerically Sorted: " + points.join(", "));
+        }
+
+        function l81_act3() {
+            let numbers = [4, 9, 16, 25];
+            let newArr = numbers.map(x => x * 10);
+            log("out_81_3", "Original: " + numbers + "\nMapped (*10): " + newArr);
+        }
+
+        function l81_act4() {
+            let x = 10;
+            let y = 20;
+            let text = "x * y";
+            let result = eval(text); // Evaluating expression stored in string
+            log("out_81_4", `Evaluating "${text}" result is: ${result}`);
+        }
+
+        function l81_acp() {
+            let numbers = [4, 9, 16, 25];
+            let roots = numbers.map(Math.sqrt);
+            roots.sort((a,b) => b - a); // Sort descending
+            log("out_81_acp", "Roots (Descending): " + roots.join(", "));
+        }
+
+        // ================= LESSON 82 LOGIC =================
+        function l82_act1() {
+            let x = 123;
+            let s = String(x);
+            let b = Boolean(1);
+            log("out_82_1", `Number to String: ${s} (type: ${typeof s})\n1 to Boolean: ${b}`);
+        }
+
+        function l82_act2() {
+            let str = "Please visit Microsoft!";
+            let n = str.search("Microsoft");
+            let rep = str.replace("Microsoft", "Google");
+            log("out_82_2", `Found at index: ${n}\nReplaced: ${rep}`);
+        }
+
+        function l82_act3() {
+            try {
+                adddlert("Welcome guest!"); // Typo on purpose
+            }
+            catch(err) {
+                log("out_82_3", "Error caught: " + err.message);
+            }
+        }
+
+        function l82_act4() {
+            const hello = (val) => "Hello " + val;
+            log("out_82_4", hello("World! (via Arrow Function)"));
+        }
+
+        function l82_acp() {
+            const message = document.getElementById("out_82_acp");
+            message.innerText = "";
+            let x = document.getElementById("errInput").value;
+            try {
+                if(x.trim() == "") throw "empty";
+                if(isNaN(x)) throw "not a number";
+                x = Number(x);
+                if(x < 5) throw "too low";
+                if(x > 10) throw "too high";
+                message.innerText = "Input is " + x;
+            }
+            catch(err) {
+                message.innerText = "Input is " + err;
+            }
+        }
+
+        // ================= LESSON 83 LOGIC =================
+        function l83_act1() {
+            let text = '{"employees":[' +
+            '{"firstName":"John","lastName":"Doe" },' +
+            '{"firstName":"Anna","lastName":"Smith" }]}';
+            let obj = JSON.parse(text);
+            let backToStr = JSON.stringify(obj);
+            log("out_83_1", "Parsed Name: " + obj.employees[1].firstName + "\nStringified: " + backToStr);
+        }
+
+        function l83_act2() {
+            function myDisplayer(some) {
+                log("out_83_2", some);
+            }
+            function myCalculator(num1, num2, myCallback) {
+                let sum = num1 + num2;
+                myCallback("Result of Callback: " + sum);
+            }
+            myCalculator(5, 5, myDisplayer);
+        }
+
+        function l83_act3() {
+            let myPromise = new Promise(function(myResolve, myReject) {
+                let x = 0; // change to 1 to fail
+                if (x == 0) { myResolve("OK"); } else { myReject("Error"); }
+            });
+
+            myPromise.then(
+                function(value) { log("out_83_3", "Promise Resolved: " + value); },
+                function(error) { log("out_83_3", "Promise Rejected: " + error); }
+            );
+        }
+
+        async function l83_act4() {
+            let myPromise = new Promise(function(resolve) {
+                setTimeout(function() { resolve("I love JS !! (Async/Await)"); }, 1000);
+            });
+            log("out_83_4", "Waiting...");
+            let result = await myPromise;
+            log("out_83_4", result);
+        }
+
+        async function l83_acp() {
+            log("out_83_acp", "Fetching data...");
+            // Simulating a fetch delay
+            await new Promise(r => setTimeout(r, 1000));
+            log("out_83_acp", "Data loaded asynchronously!");
+        }
+
+        // ================= LESSON 84 LOGIC =================
+        function l84_act1() {
+            let x = document.getElementById("emailVal").value;
+            if (x.includes("@")) {
+                log("out_84_1", "Valid Email format.");
+            } else {
+                log("out_84_1", "Invalid Email.");
+            }
+        }
+
+        function l84_act2() {
+            const inpObj = document.getElementById("numVal");
+            if (!inpObj.checkValidity()) {
+                log("out_84_2", inpObj.validationMessage);
+            } else {
+                log("out_84_2", "Input OK");
+            }
+        }
+
+        function l84_act3() {
+            let n1 = parseFloat(document.getElementById("calc1").value);
+            let n2 = parseFloat(document.getElementById("calc2").value);
+            let op = document.getElementById("operator").value;
+            let res = 0;
+            if(op === "+") res = n1 + n2;
+            else if(op === "-") res = n1 - n2;
+            else if(op === "*") res = n1 * n2;
+            else if(op === "/") res = n1 / n2;
+            log("out_84_3", "Result: " + res);
+        }
+
+        function l84_acp() {
+            let val = document.getElementById("acp84Input").value;
+            if (val === "") {
+                log("out_84_acp", "Please enter a number");
+            } else if (val < 50) {
+                log("out_84_acp", "Valid (Less than 50)");
+            } else {
+                log("out_84_acp", "Invalid (Must be < 50)");
+            }
+        }
+    </script>
+</body>
+</html>
